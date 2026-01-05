@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Özel Poker Kulübü</title>
+
+<style>
+:root{
+  --gold:#f5c46b;
+  --purple:#6a1b9a;
+  --dark:#0b0b0f;
+}
+
+body{
+  margin:0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background:
+    radial-gradient(circle at top, #1a0033, #000),
+    linear-gradient(135deg, #000, #1a1a1a);
+  color:#fff;
+  text-align:center;
+}
+
+.container{
+  padding:50px 20px 70px;
+  max-width:420px;
+  margin:auto;
+}
+
+.badge{
+  display:inline-block;
+  padding:6px 14px;
+  border-radius:20px;
+  background:linear-gradient(135deg,var(--purple),#000);
+  color:var(--gold);
+  font-size:13px;
+  letter-spacing:1px;
+  margin-bottom:20px;
+}
+
+h1{
+  font-size:28px;
+  margin-bottom:10px;
+  background:linear-gradient(135deg,var(--gold),#fff);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.subtitle{
+  font-size:15px;
+  opacity:.85;
+  margin-bottom:35px;
+}
+
+.card{
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:18px;
+  padding:25px 20px;
+  backdrop-filter:blur(10px);
+}
+
+.item{
+  margin:14px 0;
+  font-size:16px;
+}
+
+.highlight{
+  color:var(--gold);
+  font-weight:700;
+}
+
+.button{
+  display:block;
+  margin-top:35px;
+  padding:18px;
+  border-radius:16px;
+  background:linear-gradient(135deg,var(--gold),#ffdd9a);
+  color:#000;
+  text-decoration:none;
+  font-weight:800;
+  font-size:18px;
+  box-shadow:0 10px 30px rgba(245,196,107,.35);
+}
+
+.footer{
+  margin-top:25px;
+  font-size:12px;
+  opacity:.6;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+  <div class="badge">PRIVATE ACCESS</div>
+
+  <h1>Türkiye Özel Poker Kulübü</h1>
+  <div class="subtitle">
+    Herkese açık değil • Sınırlı erişim • Tam kontrol
+  </div>
+
+  <div class="card">
+    <div class="item">🔥 <span class="highlight">%50 Rakeback Sizin</span></div>
+    <div class="item">🕒 7/24 Aktif Masalar</div>
+    <div class="item">🕶️ %100 Anonim Oyun</div>
+    <div class="item">👑 VIP Yöneticiler</div>
+    <div class="item">📲 Sadece Telegram Üzerinden</div>
+  </div>
+
+  <a class="button" href="https://t.me/+-zx9-viOsXozZTY0">
+    Telegram’a Katıl
+  </a>
+
+  <div class="footer">
+    Davetiye ile giriş • Güvenli ortam
+  </div>
+
+</div>
+</body>
+</html>
